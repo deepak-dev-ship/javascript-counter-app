@@ -1,0 +1,40 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+#count-container {
+  width: auto;
+  height: auto;
+  background-color: grey;
+  border: none;
+  border-radius: 20px;
+  padding: 20px;
+}
+#count-number {
+  display: block;
+  text-align: center;
+  font-size: 4em;
+}
+.buttons {
+  margin-top: 20px;
+  padding: 20px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background-color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.buttons:hover {
+  transform: translateY(-4px);
+  color: black;
+  background-color: white;
+}
